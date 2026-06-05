@@ -1,0 +1,14 @@
+[
+  {
+    "id": 101,
+    "user_id": 1,
+    "priority": "High",
+    "message": "Interview scheduled tomorrow"
+  },
+  {
+    "id": 102,
+    "user_id": 2,
+    "priority": "Low",
+    "message": "Profile updated"
+  }
+]
